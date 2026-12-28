@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+      <form id="myform">
+          <label for="username">Username : </label>
+          <input type="text"  id="username" placeholder="Enetr Username">
+          <br><br>
+          <label for="email">Email : </label>
+          <input type="email" id="email" placeholder="Enter Email">
+          <br><br>
+          <button type="submit">Submit</button>
+      </form>
+      <br><br>
+      <span id="msg"></span>
+   <script>
+    let form = document.getElementById("myform");
+    form.addEventListener("submit",(event)=>{
+      event.preventDefault();
+      let username = document.getElementById("username").value;
+      let email = document.getElementById("email").value;
+      let msg = `thank you for submitting ${username} . we will 
+       contact you on ${email}`;
+      document.getElementById("msg").textContent = msg;
+      form.reset();
+    })
+    
+   </script>
+</body>
+</html>
+
+
